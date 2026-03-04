@@ -1,0 +1,28 @@
+{
+    "name": "degree-verification-api",
+    "version": "1.0.0",
+    "description": "Degree verification REST API using Fabric Gateway",
+    "main": "dist/server.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/server.js",
+        "dev": "ts-node-dev --respawn src/server.ts"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "dependencies": {
+        "@grpc/grpc-js": "^1.14.0",
+        "@hyperledger/fabric-gateway": "^1.10.0",
+        "express": "^4.21.2",
+        "morgan": "^1.10.0"
+    },
+    "devDependencies": {
+        "@tsconfig/node20": "^20.1.9",
+        "@types/express": "^4.17.21",
+        "@types/node": "^20.19.33",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "~5.8"
+    }
+}
+
